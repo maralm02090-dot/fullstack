@@ -1,0 +1,26 @@
+[
+  {
+    "id": 3,
+    "title": "Кино",
+    "amount": 15000,
+    "category": "fun"
+  },
+  {
+    "id": 4,
+    "title": "Дэвтэр, үзэг",
+    "amount": 6500,
+    "category": "school"
+  },
+  {
+    "title": "rrewrew",
+    "amount": 43243,
+    "category": "transport",
+    "id": 6
+  },
+  {
+    "title": "maralaa bronny james",
+    "amount": "100",
+    "category": "food",
+    "id": 7
+  }
+]
